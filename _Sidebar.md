@@ -7,7 +7,8 @@
 * [Best Practices](https://github.com/TylerAdamMartinez/Optimal-Accessibility/wiki/Best-Practices)
 
 **API**
-* [Integration] (https://github.com/TylerAdamMartinez/Optimal-Accessibility/wiki/API-Integration)
+* [Application Protocol Interface](https://github.com/TylerAdamMartinez/Optimal-Accessibility/wiki/Application-Protocol-Interface)
+* [Integration](https://github.com/TylerAdamMartinez/Optimal-Accessibility/wiki/API-Integration)
 * [User Authentication](https://github.com/TylerAdamMartinez/Optimal-Accessibility/wiki/User-Authentication)
 * [Database Placement and Retrieval](https://github.com/TylerAdamMartinez/Optimal-Accessibility/wiki/Database-Placement-and-Retrieval)
 
