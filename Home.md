@@ -16,3 +16,6 @@ This wiki is broken down into four distinct sections, development, API, applicat
    * A complete and comprehensive user manual for the graphic user interface
 * Accessibility Rating System
    * Explains how the algorithm that [Hank Peeples](https://github.com/hankpeeples) and [Tyler Adam Martinez](https://github.com/TylerAdamMartinez/) created and used for this project goes from an image to an accessibility rating. The accessibility rating scores the poster's text, structure, and color quality in terms of its accessibility
+
+## Early Project Designs 
+This project like many other software projects has gone through many design changes from starting idea to version `v1.0.0`; for examples of some of the early design patterns and ideas checkout [Sprint 2](https://github.com/TylerAdamMartinez/Optimal-Accessibility/blob/main/Docs/Sprint2-SoftwareRequirement-v1.1.pdf) and [Sprint 3](https://github.com/TylerAdamMartinez/Optimal-Accessibility/blob/main/Docs/Sprint3-Design-v1.pdf) documents that can also be found in this project's root directory under /Docs folder
