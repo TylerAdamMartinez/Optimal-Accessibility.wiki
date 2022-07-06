@@ -1,5 +1,3 @@
-# Conventions
-
 ### Commit Convention
 Git commits should only encompass one thing. The general convention for commits in this project is the first part of the commit message is surrounded by brackets and tells the reviewer what part of the code has been touched/modified. The next part is the type of commit it is, and that part is separated by a colon. Commit types are dictated by the Conventional Commits' standard types that can be seen in more detail on their website [here](https://www.conventionalcommits.org/en/v1.0.0/#summary). The last part of the commit message is a brief one-line summary of the action being done by the commit. If any more information is needed then that information should be told to the reviewer in the commit's body massage. 
 
