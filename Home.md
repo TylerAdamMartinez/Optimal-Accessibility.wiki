@@ -1,6 +1,6 @@
-# Welcome to the Optimal-Accessibility wiki!
 ![Optimal-Accessibility-Logo](https://github.com/TylerAdamMartinez/Optimal-Accessibility/blob/main/Application/src/Components/Optimal-Accessibility-Logo.png)
 
+# Welcome to the Optimal-Accessibility wiki!
 Optimal Accessibility is [Hank Peeples](https://github.com/hankpeeples) and [Tyler Adam Martinez](https://github.com/TylerAdamMartinez/)'s  University of North Texas (UNT) College of engineering Software Engineering class (CSCE 3444) main project. For more information about the college of engineering at UNT click [here](https://engineering.unt.edu/), and more information about the CSCE 3444, Software Engineering course material click [here](http://catalog.unt.edu/preview_course_nopop.php?catoid=22&coid=83986). The Optimal Accessibility project aims to create a web application that calculates the accessibility rating of academic posters.
 
 ## Wiki Breakdown
