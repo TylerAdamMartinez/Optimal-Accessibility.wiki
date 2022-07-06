@@ -1,7 +1,7 @@
 ### Why? We decided to use Pull Requests (PRs)
 PRs is a feature that makes it easier for developers to collaborate; plus, GitHub provides a user-friendly web interface for discussing proposed changes before integrating them into the project.
 
-### General Process
+### The General PR Process
 1. Task gets created in Trello (the team management software used for this project) with a set of requirements for completion
 2. Create a new branch with the name of the task as the name of the branch
 3. Commit changes as needed and always follow the commit convention established
