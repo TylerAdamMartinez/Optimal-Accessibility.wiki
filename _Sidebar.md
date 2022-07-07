@@ -18,3 +18,4 @@
 
 **Accessibility Rating System**
 * [Accessibility Rating System](https://github.com/TylerAdamMartinez/Optimal-Accessibility/wiki/Accessibility-Rating-System)
+* [Word Recognition](https://github.com/TylerAdamMartinez/Optimal-Accessibility/wiki/Word-Recognition)
