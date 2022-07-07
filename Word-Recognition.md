@@ -16,10 +16,10 @@ int main()
 	cout << "Remove Spaces" << endl;
 
 	string file_name = "core-wordnet.txt";
-	ifstream text_file;
+	ifstream wordnet_input_file;
 	try
 	{
-		text_file.open(file_name);
+		wordnet_input_file.open(file_name);
 	}
 	catch(exception& ex)
 	{
@@ -31,16 +31,21 @@ int main()
 	string file_stream;
 	regex regex_obj("\\[[A-Za-z ]*\\]");
 	smatch regex_match;
-	if(text_file.is_open())
+
+	ofstream word_bank_file;
+	if(wordnet_input_file.is_open())
 	{
-		while(getline(text_file, file_stream))
+		word_bank_file.open("word_bank_file.txt");
+		while(getline(wordnet_input_file, file_stream))
 		{
 			if(regex_search(file_stream, regex_match, regex_obj))
 			{
 				cout << trim(regex_match[0]) << endl;
+				word_bank_file << trim(regex_match[0]) << '\n';
 			}
 		}
-		text_file.close();
+		wordnet_input_file.close();
+		word_bank_file.close();
 	}	
 	return EXIT_SUCCESS;
 }
@@ -53,7 +58,6 @@ std::string trim(std::string str)
 	return str;
 }
 
-
 ```
 
-Use this code above to remove not needed strings. will use the result into a file that will be used to detect words
+Use this code above to remove not needed strings. will use the result in a file that will be used to detect words
