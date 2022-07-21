@@ -6,7 +6,6 @@ If the text rating for your poster is low, the following list could help you fin
 - Text size (not too small or too big)
 - Text orientation(vertical text can't be read easily)
 - Spelling
-<br/>
 
 ## Structure
 The structure rating uses both text and a split-up, 3x1 grid of the original image. Text size is compared with its parent section's location, whether it be top, middle, or bottom to find out if that specific text could be considered a heading or simply informative text. The final structure rating also uses the ratings from text and color to average itself out.
@@ -16,7 +15,6 @@ If the structure rating for your poster is low, the following list could help yo
 - A low text rating can affect the structure
 - A low color rating can affect the structure
 - Large font in an area that shouldn't be used as a heading
-<br/>
 
 ## Color
 The color rating uses a 3x3 grid of the original image to find and evaluate color contrast. The color contrast is based on various colors found in the background and text of each grid section. The application uses a color contrast testing tool to figure out whether the colors are suitable to be used in close proximity to each other.
